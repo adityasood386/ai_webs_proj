@@ -17,7 +17,7 @@ The goal isn't just to generate sites—it's to understand how AI models interpr
 3. **Documented Workflows:** Each project folder includes notes on the model used, what worked, and where the AI struggled.
 
 ---
-
+<!--
 ## 📂 Projects Index
 
 | # | Project | AI Tool(s) Used | Focus / Experiment | Link |
@@ -26,4 +26,4 @@ The goal isn't just to generate sites—it's to understand how AI models interpr
 | 02 | **Project Name** | v0 / Bolt / Cursor | Interactive dashboard UI | [View Folder](./02-project-name) |
 | 03 | **Project Name** | *Add tool* | *Add focus* | [View Folder](./03-project-name) |
 
----
+--- ->
